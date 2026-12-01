@@ -1,0 +1,27 @@
+{
+  "phase": "4",
+  "chat_url": "https://chat-avsb5v4xia-uc.a.run.app",
+  "ui_url": "https://storage.googleapis.com/eurecomgpt-lab-511412-eurecomgpt/index.html",
+  "before": {
+    "session_id": "grade-e33e17",
+    "chat_replies": 3,
+    "instance": "3b90c784",
+    "store": "memory",
+    "history_status": 200,
+    "message_count": 6
+  },
+  "sample": {
+    "question": "love and death",
+    "reply": " caise todlaw the healter your hast:\nYour none patience more fares what?\nOn swor",
+    "retrieved": [
+      45,
+      26,
+      33
+    ]
+  },
+  "after": {
+    "instance": "16da768c",
+    "history_status": 404,
+    "message_count": 0
+  }
+}
